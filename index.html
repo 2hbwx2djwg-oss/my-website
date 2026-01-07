@@ -1,0 +1,73 @@
+<section id="features" class="section features">
+  <div class="container">
+    <h2>Features</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Fast</h3>
+        <p>Optimized for speed so visitors get the info they need quickly.</p>
+      </article>
+      <article class="card">
+        <h3>Responsive</h3>
+        <p>Looks great on mobile, tablet, and desktop.</p>
+      </article>
+      <article class="card">
+        <h3>Accessible</h3>
+        <p>Built with accessibility best practices in mind.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="section portfolio">
+  <div class="container">
+    <h2>Portfolio</h2>
+    <div class="grid portfolio-grid">
+      <figure class="portfolio-item">
+        <img src="https://via.placeholder.com/400x250.png?text=Project+1" alt="Project 1">
+        <figcaption>Project 1 — Short description</figcaption>
+      </figure>
+      <figure class="portfolio-item">
+        <img src="https://via.placeholder.com/400x250.png?text=Project+2" alt="Project 2">
+        <figcaption>Project 2 — Short description</figcaption>
+      </figure>
+      <figure class="portfolio-item">
+        <img src="https://via.placeholder.com/400x250.png?text=Project+3" alt="Project 3">
+        <figcaption>Project 3 — Short description</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>Have questions? Send a message and we’ll get back to you.</p>
+        <ul>
+          <li>Email: hello@example.com</li>
+          <li>Phone: (555) 123-4567</li>
+        </ul>
+      </div>
+
+      <!-- Replace the action URL with your Formspree endpoint or your backend POST endpoint -->
+      <form id="contact-form" class="contact-form" method="POST" action="https://formspree.io/f/your_form_id">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="_replyto" required>
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <input type="hidden" name="_subject" value="New contact from website">
+        <button type="submit" class="btn">Send Message</button>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
